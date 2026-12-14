@@ -121,7 +121,7 @@ requirements.txt
 
 ## Background
 
-This started as a team final project for **CS 129: Introduction to Machine Learning** at Stanford. The numbers reported for the course came from an earlier version of the code, before the look-ahead leak was found. The cleaned pipeline, leak fix, re-evaluation and seed-robustness analysis in this repository were added afterwards.
+This started as a final project for **CS 129: Introduction to Machine Learning** at Stanford. The numbers reported for the course came from an earlier version of the code, before the look-ahead leak was found. The cleaned pipeline, leak fix, re-evaluation and seed-robustness analysis in this repository were added afterwards.
 
 ### References
 
