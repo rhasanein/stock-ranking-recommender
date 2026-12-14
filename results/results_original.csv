@@ -1,0 +1,13 @@
+,train,val,test
+Adaptive Blend,0.8698,0.8996,0.8744
+Oracle (hindsight),0.8698,0.8996,0.8744
+KNN (k=5),0.8680,0.8995,0.8744
+Linear Regression,0.8698,0.8996,0.8744
+MLP,0.8698,0.8993,0.8744
+Logistic Regression,0.8696,0.8994,0.8744
+Random Forest,0.8695,0.8993,0.8744
+XGBoost,0.8696,0.8996,0.8744
+Decision Tree,0.8671,0.8942,0.8711
+Mean Reversion,0.7951,0.8338,0.8230
+Momentum,0.7997,0.8047,0.7824
+LSTM,0.7997,0.8047,0.7824
